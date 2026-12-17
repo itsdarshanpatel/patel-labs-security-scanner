@@ -1,14 +1,14 @@
-=== WP Security Hardening Scanner ===
+=== Patel Labs Security Scanner ===
 Contributors: itsdarshanpatel
 Tags: security, hardening, scanner, audit, site health
 Requires at least: 5.8
-Tested up to: 6.8
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Free, read-only security hardening scanner for WordPress. Checks 24 common weak spots and gives a score with plain-language fixes. No data leaves your site.
+Free, read-only WordPress security scanner. 24 checks, a 0-100 score and plain-language fixes. Nothing leaves your site.
 
 == Description ==
 

@@ -1,8 +1,8 @@
-# WP Security Hardening Scanner
+# Patel Labs Security Scanner
 
 Free, read-only WordPress plugin that checks 24 common security weak spots and gives a 0-100 score with plain-language fixes.
 
-**Download:** [wp-security-hardening-scanner.zip](./wp-security-hardening-scanner.zip) (click the file, then "Download raw file"). Then in WordPress go to Plugins, Add New, Upload Plugin.
+**Download:** [patel-labs-security-scanner.zip](./patel-labs-security-scanner.zip) (click the file, then "Download raw file"). Then in WordPress go to Plugins, Add New, Upload Plugin.
 
 ## What it checks
 
