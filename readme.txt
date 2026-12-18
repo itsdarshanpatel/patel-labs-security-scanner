@@ -1,4 +1,4 @@
-=== Patel Labs Security Scanner ===
+=== Speedwright Security Scanner ===
 Contributors: itsdarshanpatel
 Tags: security, hardening, scanner, audit, site health
 Requires at least: 5.8

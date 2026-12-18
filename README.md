@@ -1,8 +1,8 @@
-# Patel Labs Security Scanner
+# Speedwright Security Scanner
 
 Free, read-only WordPress plugin that checks 24 common security weak spots and gives a 0-100 score with plain-language fixes.
 
-**Download:** [patel-labs-security-scanner.zip](./patel-labs-security-scanner.zip) (click the file, then "Download raw file"). Then in WordPress go to Plugins, Add New, Upload Plugin.
+**Download:** [speedwright-security-scanner.zip](./speedwright-security-scanner.zip) (click the file, then "Download raw file"). Then in WordPress go to Plugins, Add New, Upload Plugin.
 
 ## What it checks
 
